@@ -1,0 +1,5 @@
+# On fail DON'T try the next store
+GT4500,2,1,1,0
+TORPEDO,SINGLE
+TORPEDO,SINGLE
+TORPEDO,SINGLE
